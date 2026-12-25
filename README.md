@@ -19,6 +19,10 @@
 [Tested Models](#-list-of-tested-models)
 
 </div>
+<p align="center">
+<img width="192" alt="SakuraFPDoom fpmenu launcher" src="https://github.com/user-attachments/assets/49d8d57e-7d10-4fde-bbc4-22b4dcf06d0b" />
+<img width="300" alt="Doom running on SC6531E" src="https://github.com/user-attachments/assets/17dfe632-4f33-4ca7-a444-254e8917513a" />
+</p>
 
 ---
 
