@@ -2,6 +2,8 @@
 
 # 🌸 SakuraFPDoom
 
+**Heavily fixed and revamped fork of upstream [fpdoom](https://github.com/ilyakurdyukov/fpdoom).**
+
 **Bare-metal game ports, emulators & a custom launcher for Spreadtrum/Unisoc feature phones**
 
 ![Platform](https://img.shields.io/badge/chipsets-SC6530%20%7C%20SC6531%20%7C%20SC6531E%20%7C%20UMS9117-ff69b4?style=flat-square)
@@ -11,8 +13,7 @@
 
 [Ports](#-included-ports--emulators) •
 [SD Card Install](#-installation-on-sd-card) •
-[`fpmenu`](#-fpmenu-launcher) •
-[Overlay](#-in-game---overlay-screenshots--quick-exit) •
+[fpmenu](#-fpmenu-launcher) •
 [Build](#-build) •
 [Controls](#-game-controls) •
 [Tested Models](#-list-of-tested-models)
@@ -376,6 +377,5 @@ cd workdir && ../libc_server -- --bright 50 --rotate 3 doom
 This project is a fork of [**ilyakurdyukov/fpdoom**](https://github.com/ilyakurdyukov/fpdoom).  
 All original credit goes to this legend.
 
-*🌸 SakuraFPDoom — built for tiny screens and big nostalgia.*
 
 </div>
